@@ -2,7 +2,7 @@ uCPE use case and deployment models:
 ====================================
 Edge cloud deployment challenges in customer locations:
 
-Onboarding of uCPE itself require lot of IT integration work.
+ Onboarding of uCPE itself require lot of IT integration work.
 Operational challanges.
 1.SNMP:
 -CPE should support SNMP trap monitoring, where customer will integrate the traps to their ticketing system for UCPE monitoring.(Currently we dont have source IP configuration for the traps)
